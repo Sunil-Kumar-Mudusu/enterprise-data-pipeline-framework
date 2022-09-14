@@ -2,9 +2,8 @@
 
 Maps the published paper's concepts to implementation modules.
 
-> This framework was originally conceptualized on 2022-11-11 and later
-> formalized as a GitHub reference implementation based on the published
-> article.
+> This framework is based on the article published on 2022-09-14 and later
+> formalized as a GitHub reference implementation.
 
 **Reference:**
 *PyHadoopLake: A Python-Native Framework for Building Scalable Lakehouse

@@ -6,9 +6,8 @@ Framework for Building Scalable Lakehouse Architectures on Hadoop*, demonstratin
 declarative ETL, schema-aware validation, quality scoring, lineage tracking,
 and audit logging.
 
-> This framework was originally conceptualized on 2022-11-11 and later
-> formalized as a GitHub reference implementation based on the published
-> article.
+> This framework is based on the article published on 2022-09-14 and later
+> formalized as a GitHub reference implementation.
 
 **Published article reference:**
 *PyHadoopLake: A Python-Native Framework for Building Scalable Lakehouse
@@ -70,7 +69,7 @@ See `docs/architecture.md` and `docs/article_mapping.md` for full details.
 **Requirements:** Python 3.11+
 
 ```bash
-git clone https://github.com/reachsunilmudusu-rgb/enterprise-data-pipeline-framework.git
+git clone https://github.com/Sunil-Kumar-Mudusu/enterprise-data-pipeline-framework.git
 cd enterprise-data-pipeline-framework
 
 python -m venv .venv
@@ -238,9 +237,8 @@ MIT License - see `LICENSE`.
 
 ## Citation
 
-*PyHadoopLake: A Python-Native Framework for Building Scalable Lakehouse
-Architectures on Hadoop.*
-Sunil Kumar Mudusu. International Journal of Research Publications in
-Engineering, Technology and Management (IJRPETM), Vol. 5 Issue 5, Sep-Oct 2022.
+```
+Mudusu, S. K. (2022). PyHadoopLake: A Python-Native Framework for Building Scalable
+Lakehouse Architectures on Hadoop. IJRPETM, Vol. 5 Issue 5, Sep-Oct 2022.
 DOI: https://doi.org/10.15662/IJRPETM.2022.0505007
-https://www.ijrpetm.com/index.php/IJRPETM/article/view/473
+```
